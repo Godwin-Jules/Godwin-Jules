@@ -1,8 +1,8 @@
 # Hi, I'm Dieu donné K. Jules MILEGNE 👋
 
-### 👨‍💻 Full-Stack Software Engineer | Mobile Developer | Python & Django Mentor
+### 👨‍💻 Full-Stack Software Engineer | Mobile Developer | Mentor & Trainer
 
-Welcome to my GitHub! I'm a software engineer based in **Lomé, Togo 🇹🇬**, passionate about building reliable full-stack systems, cross-platform mobile apps, and empowering upcoming developers. Whether I'm architecting **NestJS / Next.js** backends or mentoring students in **Python & Django**, my goal is to ship clean, pragmatic software that solves real-world problems.
+Welcome to my GitHub! I'm a software engineer from **Lomé, Togo 🇹🇬** who loves building pragmatic software that works in the real world—from scalable full-stack platforms to cross-platform mobile apps. Outside of shipping code, I'm passionate about mentoring upcoming developers and continuously leveling up in **DevOps** and cloud engineering.
 
 ---
 
@@ -19,12 +19,12 @@ Welcome to my GitHub! I'm a software engineer based in **Lomé, Togo 🇹🇬**,
 ### 🌱 What do I do and What have I done?
 
 - **Full-Stack Software Engineering:** Architecting and shipping production web platforms—covering warehouse & delivery logistics, shop & inventory management, content management systems, member registries, and recruitment portals—using **NestJS**, **Next.js**, **TypeScript**, **Prisma**, and **PostgreSQL**.
-- **Mentorship & Training:** Served as a **Python & Django Mentor & Trainer** for the *Club Génie Informatique de l'EPL* (2023–2024) and trained aspiring developers in Python fundamentals, algorithms, and backend web development.
+- **Mentorship & Training:** Served as a **Python & Django Mentor & Trainer** for the _Club Génie Informatique de l'EPL_ (2023–2024) and trained aspiring developers in Python fundamentals, algorithms, and backend web development.
 - **OIF DCLIC Programs:** Completed the **OIF DCLIC Mobile Development** track (Intermediate & Advanced levels with **Flutter & Dart**), and currently enrolled in the **OIF DCLIC DevOps** course (since December 7, 2026).
 
 ### ⚡ One line that describes me best?
 
-*An engineer who loves turning messy operational workflows into clean, reliable systems—and helping others level up along the way.* 🚀
+_An engineer who loves turning messy operational workflows into clean, reliable systems—and helping others level up along the way._ 🚀
 
 ---
 
@@ -62,15 +62,15 @@ Welcome to my GitHub! I'm a software engineer based in **Lomé, Togo 🇹🇬**,
 
 ### 📌 Featured Repositories
 
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| [**Mentorat_EPL_2024-Python**](https://github.com/Godwin-Jules/Mentorat_EPL_2024-Python) | `Python` | Curriculum, exercises, and source code from the 2023–2024 Python mentorship at EPL's Computer Engineering Club. |
-| [**Mentorat_EPL_2024-Django**](https://github.com/Godwin-Jules/Mentorat_EPL_2024-Django) | `Python` · `Django` | Hands-on Django web development mentorship materials and projects for EPL students. |
-| [**notes_manager**](https://github.com/Godwin-Jules/notes_manager) | `Dart` · `Flutter` | Mobile note-taking application built to validate the OIF DCLIC Intermediate Mobile Development track. |
-| [**bookshelf**](https://github.com/Godwin-Jules/bookshelf) | `Dart` · `Flutter` | Personal library manager mobile application. |
-| [**team-management**](https://github.com/Godwin-Jules/team-management) | `TypeScript` | Team and role-based access management web application. |
-| [**S3_NumericalAlgorithm**](https://github.com/Godwin-Jules/S3_NumericalAlgorithm) | `Python` | Numerical algorithms implemented in Python during Semester 3 at EPL. |
-| [**VirtualDoctor**](https://github.com/Godwin-Jules/VirtualDoctor) | `Python` | CLI virtual medical consultation tool focused on BMI analysis and health guidance. |
+| Project                                                                                  | Stack               | Highlights                                                                                                      |
+| :--------------------------------------------------------------------------------------- | :------------------ | :-------------------------------------------------------------------------------------------------------------- |
+| [**Mentorat_EPL_2024-Python**](https://github.com/Godwin-Jules/Mentorat_EPL_2024-Python) | `Python`            | Curriculum, exercises, and source code from the 2023–2024 Python mentorship at EPL's Computer Engineering Club. |
+| [**Mentorat_EPL_2024-Django**](https://github.com/Godwin-Jules/Mentorat_EPL_2024-Django) | `Python` · `Django` | Hands-on Django web development mentorship materials and projects for EPL students.                             |
+| [**notes_manager**](https://github.com/Godwin-Jules/notes_manager)                       | `Dart` · `Flutter`  | Mobile note-taking application built to validate the OIF DCLIC Intermediate Mobile Development track.           |
+| [**bookshelf**](https://github.com/Godwin-Jules/bookshelf)                               | `Dart` · `Flutter`  | Personal library manager mobile application.                                                                    |
+| [**team-management**](https://github.com/Godwin-Jules/team-management)                   | `TypeScript`        | Team and role-based access management web application.                                                          |
+| [**S3_NumericalAlgorithm**](https://github.com/Godwin-Jules/S3_NumericalAlgorithm)       | `Python`            | Numerical algorithms implemented in Python during Semester 3 at EPL.                                            |
+| [**VirtualDoctor**](https://github.com/Godwin-Jules/VirtualDoctor)                       | `Python`            | CLI virtual medical consultation tool focused on BMI analysis and health guidance.                              |
 
 ---
 
@@ -78,7 +78,6 @@ Welcome to my GitHub! I'm a software engineer based in **Lomé, Togo 🇹🇬**,
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=Godwin-Jules&count_private=true&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Godwin-Jules's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Godwin-Jules&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -91,8 +90,7 @@ Welcome to my GitHub! I'm a software engineer based in **Lomé, Togo 🇹🇬**,
 
 Feel free to reach out—I'm always looking forward to learning, collaborating, and building impactful products together!
 
-[![GitHub](https://img.shields.io/badge/GitHub-Godwin--Jules-181717?style=for-the-badge&logo=github)](https://github.com/Godwin-Jules)
-[![X](https://img.shields.io/badge/X-@donne__jules123-000000?style=for-the-badge&logo=x)](https://x.com/donne_jules123)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kjules--developer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kjules-developer)
 [![Email](https://img.shields.io/badge/Email-mdjulesdeveloper23%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdjulesdeveloper23@gmail.com)
 
 <p align="center">
