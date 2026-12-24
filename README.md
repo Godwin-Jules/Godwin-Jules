@@ -2,7 +2,7 @@
 
 ### 👨‍💻 Full-Stack Software Engineer | Mobile Developer | Mentor & Trainer
 
-Welcome to my GitHub! I'm a software engineer from **Lomé, Togo 🇹🇬** who loves building pragmatic software that works in the real world, from scalable full-stack platforms to cross-platform mobile apps. Outside of shipping code, I'm passionate about mentoring upcoming developers and continuously leveling up in **DevOps** and cloud engineering.
+Hi! I'm a software engineer from **Lomé, Togo 🇹🇬** who loves building pragmatic software that works in the real world, from scalable full-stack platforms to cross-platform mobile apps. Outside of shipping code, I'm passionate about mentoring upcoming developers and continuously leveling up in **DevOps** and cloud engineering.
 
 ---
 
