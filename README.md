@@ -77,7 +77,7 @@ _An engineer who loves turning messy operational workflows into clean, reliable 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Godwin-Jules&count_private=true&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Godwin-Jules's GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Godwin-Jules&count_private=true&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Godwin-Jules's GitHub Stats" />
 </p>
 
 <p align="center">
