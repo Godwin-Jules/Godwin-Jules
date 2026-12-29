@@ -90,8 +90,9 @@ _An engineer who loves turning messy operational workflows into clean, reliable 
 
 Feel free to reach out—I'm always looking forward to learning, collaborating, and building impactful products together!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kjules--developer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kjules-developer)
-[![Email](https://img.shields.io/badge/Email-mdjulesdeveloper23%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdjulesdeveloper23@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mdkjules.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kjules-developer)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdjulesdeveloper23@gmail.com)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Godwin-Jules&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
